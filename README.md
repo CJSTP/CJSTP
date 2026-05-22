@@ -1,6 +1,6 @@
 # Christine St. Pierre
 
-**Compliance Strategist & RegTech Builder**
+**Compliance Strategist**
 
 I'm a compliance executive with Big 4 consulting experience advising global financial institutions, cryptocurrency exchanges, and investment advisers on BSA/AML program design, regulatory examination management, and compliance transformation. I'm also building the tools I think would enhance compliance programs and resolve pain points. 
 
@@ -10,15 +10,13 @@ I'm a compliance executive with Big 4 consulting experience advising global fina
 - 🏦 BSA/AML program design and independent testing
 - 🔍 Regulatory examination management (FinCEN, OCC, state regulators)
 - 🕵️ Financial crime investigations, enforcement action analysis, and regulatory risk advisory (CFE)
-- 🪙 Crypto exchange compliance — MTL licensing, transaction monitoring, SAR workflows
-- 📋 Investment adviser compliance — compliance program design and gap assessments
-- 📝 Policy and procedure development, risk assessments, training programs
+- 📝 Sanctions policy and procedure development, risk assessments, training programs
 
 ---
 
 ## What I'm Building
 
-I build RegTech tools that designed to enhance compliance programs and make life easier for in-house compliance progfessionals, and consultant. 
+I buildtools that designed to enhance compliance programs and make life easier for in-house compliance progfessionals, and consultant. 
 
 | Project | Description | Stack |
 |---|---|---|
