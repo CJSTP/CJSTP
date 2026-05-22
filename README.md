@@ -2,7 +2,7 @@
 
 **Compliance Strategist**
 
-I'm a compliance executive with Big 4 consulting experience advising global financial institutions, cryptocurrency exchanges, and investment advisers on BSA/AML program design, regulatory examination management, and compliance transformation. I'm also building the tools I think would enhance compliance programs and resolve pain points. 
+I'm a compliance executive with Big 4 consulting experience advising global financial institutions, cryptocurrency exchanges, and investment advisers on BSA/AML program design, regulatory examination management, and compliance transformation. I'm also building the tools I think would enhance compliance programs and resolve pain points. These are currently tailored to financial institutions, but could be tailored to any compliance function across industries 
 
 ---
 
