@@ -7,7 +7,7 @@ I'm a compliance executive with Big 4 consulting experience advising global fina
 ---
 
 **Domain expertise:**
-- 🏦 BSA/AML program design and independent testing
+- 🏦 BSA/AML/Sanctions program design and independent testing
 - 🔍 Regulatory examination management (FinCEN, OCC, state regulators)
 - 🕵️ Financial crime investigations, enforcement action analysis, and regulatory risk advisory (CFE)
 - 📝 Sanctions policy and procedure development, risk assessments, training programs
