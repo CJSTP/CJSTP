@@ -16,7 +16,7 @@ I'm a compliance executive with Big 4 consulting experience advising global fina
 
 ## What I'm Building
 
-I buildtools that designed to enhance compliance programs and make life easier for in-house compliance progfessionals, and consultant. 
+I build tools that designed to enhance compliance programs and make life easier for in-house compliance professionals, and consultants. 
 
 | Project | Description | Stack |
 |---|---|---|
@@ -53,7 +53,7 @@ The **Signal → Enforcement Linkage** view maps current regulatory focus areas 
 
 ## Background
 
-- **Big 4 Advisory** — EY, KPMG: financial crime compliance, regulatory remediation, program buildouts
+- **Big 4 Advisory** — E financial crime compliance, regulatory remediation, program buildouts, investigations, OSINT
 - **Clients served:** Global banks, cryptocurrency exchanges, money services businesses, investment advisers
 - **Credential:** Certified Fraud Examiner (CFE)
 - **Focus areas:** Compliance program strategy, regulatory examination readiness, forensics & investigations, RegTech implementation
