@@ -26,12 +26,12 @@ My background includes complex investigations, financial crime, methodology deve
 
 ## Selected technology projects
 
-These AI-assisted application prototypes illustrate my approach to translating business requirements into structured workflows. They are not production systems. The AML Risk Scorer and Regulatory Intelligence demonstrations are available online.
+These AI-assisted application prototypes illustrate my approach to translating business requirements into structured workflows. They are not production systems. Interactive demonstrations are linked in the table below.
 
 | Project | Focus |
 |---|---|
 | [Regulatory Intelligence](https://cjstp.github.io/CJSTP/portfolio/Regulatory_Intelligence_Demo.html) | Analysis of enforcement actions and regulatory developments |
-| Compliance Dashboard | Compliance oversight and remediation |
+| [Compliance Dashboard](https://cjstp.github.io/CJSTP/portfolio/Compliance_Dashboard_Demo.html) | Crypto exchange licensing, remedial actions and BSA/AML program oversight |
 | [AML Risk Scorer](https://cjstp.github.io/CJSTP/portfolio/AML_Risk_Scorer_Demo.html) | Interactive customer risk assessment prototype using 20 fictional profiles |
 | Product Compliance Engine | Regulatory obligation mapping and product approval workflows |
 | SAR Alert Queue | Alert triage and investigation workflows |
