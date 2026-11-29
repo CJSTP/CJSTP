@@ -34,7 +34,7 @@ These AI-assisted application prototypes illustrate my approach to translating b
 | [Compliance Dashboard](https://cjstp.github.io/CJSTP/portfolio/Compliance_Dashboard_Demo.html) | Crypto exchange licensing, remedial actions and BSA/AML program oversight |
 | [AML Risk Scorer](https://cjstp.github.io/CJSTP/portfolio/AML_Risk_Scorer_Demo.html) | Interactive customer risk assessment prototype using 20 fictional profiles |
 | Product Compliance Engine | Regulatory obligation mapping and product approval workflows |
-| SAR Alert Queue | Alert triage and investigation workflows |
+| [SAR Alert Queue](https://cjstp.github.io/CJSTP/portfolio/SAR_Alert_Queue_Demo.html) | Transaction monitoring alert review, investigation and documented disposition |
 | Regulatory Calendar | Filing obligations and deadline management |
 | Client Intelligence Platform | Institutional intelligence and opportunity tracking |
 
