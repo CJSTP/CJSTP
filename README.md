@@ -26,11 +26,11 @@ My background includes complex investigations, financial crime, methodology deve
 
 ## Selected technology projects
 
-These AI-assisted application prototypes illustrate my approach to translating business requirements into structured workflows. They are not production systems. The featured AML demonstration is available online; other deployments are not currently verified.
+These AI-assisted application prototypes illustrate my approach to translating business requirements into structured workflows. They are not production systems. The AML Risk Scorer and Regulatory Intelligence demonstrations are available online.
 
 | Project | Focus |
 |---|---|
-| Enforcement Action Intelligence | Regulatory enforcement analysis and horizon scanning |
+| [Regulatory Intelligence](https://cjstp.github.io/CJSTP/portfolio/Regulatory_Intelligence_Demo.html) | Analysis of enforcement actions and regulatory developments |
 | Compliance Dashboard | Compliance oversight and remediation |
 | [AML Risk Scorer](https://cjstp.github.io/CJSTP/portfolio/AML_Risk_Scorer_Demo.html) | Interactive customer risk assessment prototype using 20 fictional profiles |
 | Product Compliance Engine | Regulatory obligation mapping and product approval workflows |
@@ -46,7 +46,17 @@ These AI-assisted application prototypes illustrate my approach to translating b
 
 An interactive application designed to demonstrate a risk-based approach to customer assessment. Users can review risk ratings, examine the factors contributing to each score and identify conditions that trigger automatic escalation. The demonstration uses 20 fictional customer profiles. No account or download is required.
 
+### Featured demonstration: Regulatory Intelligence
 
+[![Regulatory Intelligence application overview](./portfolio/regulatory-intelligence-overview.png)](https://cjstp.github.io/CJSTP/portfolio/Regulatory_Intelligence_Demo.html)
+
+**[Launch Interactive Demo](https://cjstp.github.io/CJSTP/portfolio/Regulatory_Intelligence_Demo.html)**
+
+Regulatory information is published across numerous authorities, in different formats and with varying levels of accessibility. Collecting, organizing and maintaining this information presents a significant challenge for financial institutions.
+
+This application brings enforcement actions and regulatory publications together in a single interface. Users can examine selected enforcement activity, identify areas of regulatory focus and explore common themes across publications and enforcement actions. Each record links to an agency announcement.
+
+The demonstration contains a selection of records from 2024 to 2026. It is not a comprehensive or continuously updated regulatory database.
 
 ## Professional interests
 
