@@ -44,9 +44,9 @@ These AI-assisted application prototypes illustrate my approach to translating b
 
 **[Launch Interactive Demo](https://cjstp.github.io/CJSTP/portfolio/AML_Risk_Scorer_Demo.html)**
 
-Explore risk ratings, filter the customer portfolio and inspect individual scoring breakdowns and escalation flags. No account or download required.
+An interactive application designed to demonstrate a risk-based approach to customer assessment. Users can review risk ratings, examine the factors contributing to each score and identify conditions that trigger automatic escalation. The demonstration uses 20 fictional customer profiles. No account or download is required.
 
-This AI-assisted, read-only prototype uses precomputed illustrative scores transcribed from a historical scoring configuration. Exact parity with the original engine has not been verified. It is not a production AML system or current regulatory guidance.
+Developed with AI assistance, the demonstration uses scores calculated from the original prototype's rules. The results have not been checked against the original application or validated for use in a live AML program.
 
 ## Professional interests
 
