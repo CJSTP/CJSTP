@@ -32,11 +32,17 @@ These AI-assisted application prototypes illustrate my approach to translating b
 |---|---|
 | Enforcement Action Intelligence | Regulatory enforcement analysis and horizon scanning |
 | Compliance Dashboard | Compliance oversight and remediation |
-| AML Risk Scorer | Structured customer risk assessment |
+| [AML Risk Scorer](./portfolio/AML_Risk_Scorer_Demo.html) | Interactive, downloadable customer risk assessment prototype using 20 fictional profiles |
 | Product Compliance Engine | Regulatory obligation mapping and product approval workflows |
 | SAR Alert Queue | Alert triage and investigation workflows |
 | Regulatory Calendar | Filing obligations and deadline management |
 | Client Intelligence Platform | Institutional intelligence and opportunity tracking |
+
+### Featured demonstration: AML Risk Scorer
+
+[Download the standalone HTML demonstration](https://github.com/CJSTP/CJSTP/blob/main/portfolio/AML_Risk_Scorer_Demo.html) using GitHub's **Download raw file** control, then open the saved file in a browser. Explore risk ratings, filter the customer portfolio and inspect individual scoring breakdowns and escalation flags. No account, backend or paid hosting is required after download.
+
+This AI-assisted, read-only prototype uses precomputed illustrative scores transcribed from a historical scoring configuration. Exact parity with the original engine has not been verified. It is not a production AML system or current regulatory guidance.
 
 ## Professional interests
 
