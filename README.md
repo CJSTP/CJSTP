@@ -1,6 +1,8 @@
+![Christine St. Pierre, CFE — Management Consulting, AI Evaluation, Financial Crime & Compliance, Quality Assurance](./Christine%20St.%20Pierre%20%E2%80%94%20Investigative%20Expertise.png)
+
 # Christine St. Pierre, CFE
 
-**Management Consulting · AI Evaluation · Investigations · Quality Assurance**
+**Management Consulting · AI Evaluation · Financial Crime & Compliance · Quality Assurance**
 
 I am a Certified Fraud Examiner and management consulting professional with over 17 years of experience, including nearly 14 years in Big Four consulting.
 
