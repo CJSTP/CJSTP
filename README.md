@@ -35,7 +35,7 @@ These AI-assisted application prototypes illustrate my approach to translating b
 | [AML Risk Scorer](https://cjstp.github.io/CJSTP/portfolio/AML_Risk_Scorer_Demo.html) | Interactive customer risk assessment prototype using 20 fictional profiles |
 | [Product Compliance Engine](https://cjstp.github.io/CJSTP/portfolio/Product_Compliance_Engine_Demo.html) | Early identification of regulatory concerns and structured product approval reviews |
 | [SAR Alert Queue](https://cjstp.github.io/CJSTP/portfolio/SAR_Alert_Queue_Demo.html) | Transaction monitoring alert review, investigation and documented disposition |
-| Regulatory Calendar | Filing obligations and deadline management |
+| [Regulatory Calendar](https://cjstp.github.io/CJSTP/portfolio/Regulatory_Calendar_Demo.html) | Regulatory filings, licensing renewals, deadlines and responsibility tracking |
 | Client Intelligence Platform | Institutional intelligence and opportunity tracking |
 
 ### Featured demonstration: AML Risk Scorer
