@@ -46,7 +46,7 @@ These AI-assisted application prototypes illustrate my approach to translating b
 
 An interactive application designed to demonstrate a risk-based approach to customer assessment. Users can review risk ratings, examine the factors contributing to each score and identify conditions that trigger automatic escalation. The demonstration uses 20 fictional customer profiles. No account or download is required.
 
-The demonstration uses scores calculated from the original prototype's rules. The results have not been checked against the original application or validated for use in a live AML program.
+
 
 ## Professional interests
 
