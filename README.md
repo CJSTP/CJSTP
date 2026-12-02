@@ -24,6 +24,17 @@ My background includes complex investigations, financial crime, methodology deve
 | Financial crime and investigations | AML, KYC/CDD/EDD, sanctions, fraud investigations and open-source research |
 | Regulatory compliance | Risk assessment, regulatory remediation and compliance program design |
 
+## Investigative AI Assurance
+
+Independent research into the reliability of AI systems performing investigative, compliance and risk management work. My focus is on realistic professional workflows, evidence-supported conclusions and defensible evaluation criteria.
+
+| Work sample | Focus |
+|---|---|
+| [CaseForge — Investigative Case Design](https://cjstp.github.io/CJSTP/portfolio/CaseForge_Demo.html) | Interactive case design using six fictional scenarios, evidence requirements, expected findings and illustrative grading criteria |
+| [AI Evaluation Quality Assurance](https://cjstp.github.io/CJSTP/portfolio/AI_Evaluation_QA_Demo.html) | Identifying defects in evaluation tasks, reference answers and grading criteria |
+
+Both are AI-assisted research prototypes using fictional examples. They are not validated benchmarks or production systems.
+
 ## Selected technology projects
 
 These AI-assisted application prototypes illustrate my approach to translating business requirements into structured workflows. They are not production systems. Interactive demonstrations are linked in the table below.
