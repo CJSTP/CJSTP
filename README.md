@@ -26,6 +26,8 @@ My background includes complex investigations, financial crime, methodology deve
 
 ## Investigative AI Assurance
 
+**[Explore my Investigative AI Assurance research and development portfolio](https://cjstp.github.io/CJSTP/portfolio/Investigative_AI_Assurance.html)**
+
 Independent research into the reliability of AI systems performing investigative, compliance and risk management work. My focus is on realistic professional workflows, evidence-supported conclusions and defensible evaluation criteria.
 
 | Work sample | Focus |
@@ -34,6 +36,8 @@ Independent research into the reliability of AI systems performing investigative
 | [AI Evaluation Quality Assurance](https://cjstp.github.io/CJSTP/portfolio/AI_Evaluation_QA_Demo.html) | Identifying defects in evaluation tasks, reference answers and grading criteria |
 
 Both are AI-assisted research prototypes using fictional examples. They are not validated benchmarks or production systems.
+
+My current development work includes a library of 50 investigative scenario designs across ten areas of professional practice, and reusable institutional policies, desktop procedures, transaction histories, screening results and customer records. The initial focus is commercial banking, with cryptocurrency exchange and fintech environments planned. The objective is to design evaluations that reflect actual professional workflows and test evidence analysis and judgment. The scenario designs are complete in draft; the institutional materials, completed cases and validation remain in development.
 
 ## Selected technology projects
 
@@ -74,6 +78,10 @@ The demonstration contains a selection of records from 2024 to 2026. It is not a
 AI evaluation, expert quality review, rubric design, investigative reasoning and the reliability of AI-generated professional work.
 
 Current professional development includes AI security testing and agent evaluation.
+
+## Professional availability
+
+Available for independent consulting and specialist AI evaluation engagements, subject to applicable contractual obligations. Areas of focus include complex compliance task development, professional workflow design, reference answers and rubrics, expert quality review, investigative reasoning and regulatory advisory.
 
 ## Contact
 
